@@ -13,7 +13,7 @@
 
 
 ## 순수함수  
-[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%88%98%ED%98%95_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
+[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%88%98%ED%98%95_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)  
 순수 함수란 함수형 프로그래밍에 필요한 개념으로 아래 조건을 만족하는 함수를 뜻한다.
 - 동일한 입력에는 항상 같은 값을 반환해야 한다.
 - 함수의 실행은 프로그램의 실행에 영향을 미치지 않아야 한다. (Side effect 가 없어야 한다)
@@ -25,7 +25,7 @@
 - 데이터 변경이 필요한 경우, 원본 데이터 구조를 변경하지 않고 그 데이터를 복사본을 만들어 그 일부를 변경하고, 변경한 복사본을 사용해 작업을 진행한다.
 
 ## 일급함수/일급객체  
-[위키](https://ko.wikipedia.org/wiki/%EC%9D%BC%EA%B8%89_%EA%B0%9D%EC%B2%B4)
+[위키](https://ko.wikipedia.org/wiki/%EC%9D%BC%EA%B8%89_%EA%B0%9D%EC%B2%B4)  
 - 변수나 데이터 구조안에 담을 수 있다.
 - 파라미터로 전달 할 수 있다.
 - 반환값(return value)으로 사용할 수 있다.
@@ -33,24 +33,24 @@
 - 동적으로 프로퍼티 할당이 가능하다.
 
 ## 합성함수
-[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%88%98%EC%9D%98_%ED%95%A9%EC%84%B1)
+[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%88%98%EC%9D%98_%ED%95%A9%EC%84%B1)  
 - 함수에 함수를 파라미터로 전달할 수 있다.
 - 함수의 반환값으로 함수를 사용할 수 있다.
 - 고차 함수는 1급 함수의 부분 집합(Subset)이다.
 
 ## 커링
-[위키](https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%A7%81)
+[위키](https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%A7%81)  
 ‘함수’가 ‘함수’를 반환하는 것을 의미
 - 여러 파라미터를 한번 에 받지않고 부분적으로 받은 후 함수의 실행을 늦출수 있다.
 - 변하지 않는 부분은 별도로 정의함으로 써 간단하게 재사용 할 수 있다.
 
 ## 펑터 
-[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%9E%90_(%EC%88%98%ED%95%99))
+[위키](https://ko.wikipedia.org/wiki/%ED%95%A8%EC%9E%90_(%EC%88%98%ED%95%99))  
 박싱된 값에서 값을 뺀 후, 값에 특정 함수를 적용해 타입 과 값을 변경하고, 다시 값을 박싱하는 것
 
 
 ## 모나드
-[이거](https://teamdable.github.io/techblog/Moand-and-Functional-Architecture)
+[이거](https://teamdable.github.io/techblog/Moand-and-Functional-Architecture)  
 
 
 > 당신이 만약 모나드를 이해하고 나면, 그걸 다른 사람에게 설명할 수 있는 능력을 잃어버리게 된다. 이것이 모나드의 저주다.  
