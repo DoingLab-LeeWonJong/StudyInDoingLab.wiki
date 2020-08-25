@@ -50,24 +50,7 @@
 
 
 ## 모나드
-[이거](https://aaronryu.github.io/categories/Language/Functional-Programming/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[이거](https://teamdable.github.io/techblog/Moand-and-Functional-Architecture)
 
 
 > 당신이 만약 모나드를 이해하고 나면, 그걸 다른 사람에게 설명할 수 있는 능력을 잃어버리게 된다. 이것이 모나드의 저주다.  
