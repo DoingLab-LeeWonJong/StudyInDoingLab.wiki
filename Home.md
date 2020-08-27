@@ -63,5 +63,5 @@ https://jeong-pro.tistory.com/24
 https://teamdable.github.io/techblog/Moand-and-Functional-Architecture  
 https://overcurried.com/3%EB%B6%84%20%EB%AA%A8%EB%82%98%EB%93%9C/  
 https://velog.io/@kyusung/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%9A%94%EC%95%BD  
-https://pnurep.github.io/categories/#
+https://pnurep.github.io/categories/#  
 https://aaronryu.github.io/2019/03/24/only-one-page-for-functional-programming/
